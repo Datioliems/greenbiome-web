@@ -227,9 +227,10 @@
     var cloud = mv.getAttribute('data-cloud-src');
     var local = mv.getAttribute('data-local-src');
     if (cloud) {
+      var fellBack = false;
       mv.src = cloud;
-      mv.addEventListener('error', function onErr() {
-        if (mv.src.indexOf(local) === -1) { mv.removeEventListener('error', onErr); mv.src = local; }
+      mv.addEventListener('error', function () {
+        if (!fellBack) { fellBack = true; mv.src = local; }
       });
     }
   })();
