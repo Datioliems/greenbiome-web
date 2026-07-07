@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vòng quay may mắn — Trúng voucher đến 50k | GreenBiome</title>
+<meta name="description" content="Quay vòng quay may mắn GreenBiome — mỗi ngày 3 lượt miễn phí, trúng voucher, freeship, hay 1 chai Biome-V miễn phí.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="bar">
+    <a href="index.html" class="logo"><span class="dot"></span>GREENBIOME</a>
+    <nav class="nav-links">
+      <a href="index.html">Trang chủ</a>
+      <a href="about.html">Công ty</a>
+      <a href="products.html">Sản phẩm</a>
+      <a href="technology.html">Công nghệ</a>
+      <a href="wheel.html" class="active">Vòng quay 🎡</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn sm cart-btn" id="cartOpenBtn" aria-label="Giỏ hàng">🛒<span class="cart-count" id="cartBadge">0</span></button>
+      <a href="products.html" class="btn sm solid">Đặt mua</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom:32px">
+  <div class="wrap">
+    <span class="label-caps accent">Community Rewards</span>
+    <h1 class="display-lg" style="margin-top:16px">SPIN FOR<br>VITALITY</h1>
+    <p class="body-lg" style="max-width:600px;margin-top:20px">Quay là trúng! Mỗi ngày <b>3 lượt miễn phí</b> — nhận voucher, freeship và nhiều phần quà từ GreenBiome.</p>
+  </div>
+</section>
+
+<div class="marquee">
+  <div class="track">
+    <span>3 LƯỢT QUAY MỖI NGÀY ✱ VOUCHER ĐẾN 50K ✱ FREESHIP ✱ TRÚNG BIOME-V MIỄN PHÍ ✱ CHÚC BẠN MAY MẮN ✱</span>
+    <span>3 LƯỢT QUAY MỖI NGÀY ✱ VOUCHER ĐẾN 50K ✱ FREESHIP ✱ TRÚNG BIOME-V MIỄN PHÍ ✱ CHÚC BẠN MAY MẮN ✱</span>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="wheel-wrap">
+      <div>
+        <div class="wheel-stage">
+          <div class="wheel-pointer"></div>
+          <canvas id="wheelCanvas" aria-label="Vòng quay may mắn"></canvas>
+          <button class="wheel-hub" id="wheelSpin">QUAY</button>
+        </div>
+        <div class="spin-meta" id="spinMeta"></div>
+      </div>
+      <div>
+        <span class="label-caps accent">Cơ cấu giải thưởng</span>
+        <h2 class="headline" style="margin:12px 0">Có gì trong vòng quay?</h2>
+        <p class="body-lg">Bấm nút <b>QUAY</b> ở giữa bánh xe. Mã trúng thưởng sẽ hiển thị ngay — dùng khi thanh toán đơn Biome-V.</p>
+        <div class="prize-list" id="prizeList"></div>
+        <p class="muted" style="font-size:13px;margin-top:16px">* Lượt quay được lưu theo ngày trên trình duyệt của bạn (demo). Mỗi ngày làm mới 3 lượt miễn phí.</p>
+        <a href="products.html" class="btn neon" style="margin-top:18px">Dùng mã — mua Biome-V →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- how it works -->
+<section class="zone-surface tight">
+  <div class="wrap">
+    <div class="grid-3 reveal">
+      <div class="card"><span class="icon">🎡</span><h3>1. Quay</h3><p class="muted">Mỗi ngày 3 lượt miễn phí cho mọi thành viên.</p></div>
+      <div class="card"><span class="icon">🎟️</span><h3>2. Nhận mã</h3><p class="muted">Voucher hoặc quà được lưu vào tài khoản của bạn.</p></div>
+      <div class="card neon"><span class="icon">🥤</span><h3 style="color:var(--primary)">3. Đổi ưu đãi</h3><p style="color:var(--primary)">Nhập mã khi đặt Biome-V để nhận giảm giá.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="logo">GREENBIOME</div>
+        <p style="color:#cfe0d8;margin-top:14px;max-width:320px">Tiên phong về sinh học tiêu hóa. Sản xuất tại Hà Nội.</p>
+      </div>
+      <div>
+        <h4>Khám phá</h4>
+        <a class="f-link" href="index.html">Trang chủ</a>
+        <a class="f-link" href="about.html">Về công ty</a>
+        <a class="f-link" href="products.html">Sản phẩm</a>
+        <a class="f-link" href="technology.html">Công nghệ</a>
+      </div>
+      <div>
+        <h4>Liên hệ</h4>
+        <a class="f-link" href="#">Hoàn Kiếm, Hà Nội</a>
+        <a class="f-link" href="#">hello@greenbiome.vn</a>
+        <a class="f-link" href="#">1900 xxxx</a>
+      </div>
+      <div>
+        <h4>Nhận bản tin</h4>
+        <p style="color:#cfe0d8;margin-bottom:12px">Kiến thức về probiotic &amp; sức khỏe đường ruột.</p>
+        <form onsubmit="event.preventDefault();window.GB&&GB.toast('Đã đăng ký bản tin, cảm ơn bạn! 💚')" style="display:flex;border:1px solid var(--bio-green)">
+          <input type="email" required placeholder="email@cua-ban.vn" style="flex:1;border:0;padding:11px;background:transparent;color:#fff;outline:none">
+          <button class="btn neon sm" type="submit" style="border:0">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="fine">
+      <span>© 2024 GreenBiome Labs. Engineered for Vitality.</span>
+      <span>Chương trình khuyến mãi mang tính minh họa (demo)</span>
+    </div>
+  </div>
+</footer>
+
+<!-- result modal -->
+<div class="modal-mask" id="resultMask">
+  <div class="modal" id="resultBody"></div>
+</div>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/wheel.js"></script>
+</body>
+</html>
